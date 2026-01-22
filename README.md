@@ -1,5 +1,5 @@
 # CTF Writeups
-My write-ups for Capture The Flag (CTF) competitions
+My write-ups for Capture The Flag (CTF) competitions in 2025
 
 ## Included Competitions
 
